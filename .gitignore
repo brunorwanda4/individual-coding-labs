@@ -1,0 +1,7 @@
+*.pyc
+__pycache__/
+transit_session.log
+organizer.log
+*_test.csv
+config.bat
+node_modules
